@@ -27,5 +27,5 @@ For evaluation, can download the pre-trained models for [RVOS](https://drive.goo
 ```bash scripts/eval.sh```
 
 # Acknowledgements
-Our code is based on [MeViS](https://github.com/henghuiding/MeViS) and [DsHmP](https://github.com/heshuting555/DsHmp). We thank the authors for their great work.
+Our code is based on [MeViS](https://github.com/henghuiding/MeViS) and [DsHmP](https://github.com/heshuting555/DsHmp). We thank the authors for their great works.
 
